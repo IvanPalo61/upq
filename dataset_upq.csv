@@ -3298,3 +3298,101 @@ Necesito saber si puedo titularme si tengo adeudos	titulacion	Verifica con Servi
 Por favor, ¿qué pasa con mi título si debo algún trámite?	titulacion	Verifica con Servicios Escolares o Titulación los requisitos administrativos y si existen pendientes que debas regularizar.
 donde aclaro un error en mi titulo	titulacion	Comunícate con el área de Titulación para solicitar revisión de los datos y conocer el procedimiento de corrección.
 ¿Me puedes decir a quién reporto datos incorrectos en mi título?	titulacion	Comunícate con el área de Titulación para solicitar revisión de los datos y conocer el procedimiento de corrección.
+¿Dónde está la UPQ?,ubicacion,"La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 S/N, Comunidad El Rosario, C.P. 76240, El Marqués, Querétaro."
+¿En dónde está la UPQ?,ubicacion,"La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 S/N, Comunidad El Rosario, C.P. 76240, El Marqués, Querétaro."
+¿Dónde se encuentra la UPQ?,ubicacion,"La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 S/N, Comunidad El Rosario, C.P. 76240, El Marqués, Querétaro."
+¿En dónde está la universidad?,ubicacion,"La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 S/N, Comunidad El Rosario, C.P. 76240, El Marqués, Querétaro."
+¿Dónde está la Politécnica?,ubicacion,"La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 S/N, Comunidad El Rosario, C.P. 76240, El Marqués, Querétaro."
+¿Dónde está la escuela?,ubicacion,"La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 S/N, Comunidad El Rosario, C.P. 76240, El Marqués, Querétaro."
+en donde esta la upq,ubicacion,"La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 S/N, Comunidad El Rosario, C.P. 76240, El Marqués, Querétaro."
+donde queda la universidad,ubicacion,"La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 S/N, Comunidad El Rosario, C.P. 76240, El Marqués, Querétaro."
+¿Cómo llego a la UPQ?,ubicacion,"Puedes llegar a la UPQ por la Carretera Estatal 420, en la comunidad El Rosario, El Marqués, Querétaro. El campus ocupa aproximadamente 20 hectáreas."
+como llego a la universidad,ubicacion,"Puedes llegar a la UPQ por la Carretera Estatal 420, en la comunidad El Rosario, El Marqués, Querétaro. El campus ocupa aproximadamente 20 hectáreas."
+¿Qué dirección tiene la universidad?,ubicacion,"Dirección completa: Carretera Estatal 420 S/N, Comunidad El Rosario, El Marqués, Querétaro, C.P. 76240."
+¿Cuánto vale la ficha de admisión?,costo_admision,El costo del proceso de admisión es de 15.93 UMA vigentes al momento de realizar el pago. Consulta el valor actual de la UMA.
+cuanto cuesta el examen de admision,costo_admision,El costo del proceso de admisión es de 15.93 UMA vigentes al momento de realizar el pago. Consulta el valor actual de la UMA.
+¿Cuántos pesos cuesta el proceso de admisión?,costo_admision,"Debes consultar el valor vigente de la UMA al momento de realizar el pago, ya que el costo es de 15.93 UMA."
+¿Cuál es el costo del examen de ingreso?,costo_admision,El costo del proceso de admisión es de 15.93 UMA vigentes al momento de realizar el pago. Consulta el valor actual de la UMA.
+¿Se paga para presentar el examen de admisión?,costo_admision,El proceso de admisión (que incluye curso introductorio y evaluaciones) tiene un costo de 15.93 UMA.
+que documentos piden para entrar,admision,"Generalmente se requiere: comprobante de pago, certificado de bachillerato o constancia de estudios, acta de nacimiento y copia de identificación oficial. Revisa la convocatoria vigente en www.upq.mx."
+¿Qué necesito llevar para ser aspirante?,admision,"Generalmente se requiere: comprobante de pago, certificado de bachillerato o constancia de estudios, acta de nacimiento y copia de identificación oficial. Revisa la convocatoria vigente en www.upq.mx."
+¿Cuándo abren las inscripciones de nuevo ingreso?,admision,Las convocatorias se publican en el sitio oficial www.upq.mx y en redes sociales. Consulta la página para conocer las fechas del próximo proceso.
+¿Cómo me inscribo a la UPQ?,admision,Debes realizar el pre-registro a través del enlace que se publica en la convocatoria oficial en www.upq.mx y después realizar el pago correspondiente.
+¿Cómo puedo ser alumno de la UPQ?,admision,"El proceso de admisión consiste en: 1) Realizar el pre-registro en la plataforma, 2) Pagar el costo del proceso, 3) Enviar la documentación requerida al correo proceso.admision@upq.edu.mx, 4) Presentar examen de conocimientos, examen de habilidades del pensamiento y curso de inducción."
+¿Dónde mando mis papeles de admisión?,admision,"Los documentos digitalizados se envían al correo proceso.admision@upq.edu.mx, escribiendo en el asunto tu nombre completo en mayúsculas iniciando por apellidos y sin acentos."
+¿Cuándo publican los resultados del examen de admisión?,admision,"Los resultados se publican en www.upq.mx, se envían al correo registrado y se informan a través de las redes oficiales de la universidad. Las fechas exactas aparecen en cada convocatoria."
+¿Hay examen para entrar a la UPQ?,admision,"Debes presentar el examen de conocimientos, el examen de habilidades del pensamiento y participar en el curso de inducción."
+¿Hay deportes en la universidad?,actividades,La UPQ contempla actividades deportivas y participación estudiantil. Consulta los grupos y eventos disponibles en el periodo actual.
+¿Qué deportes puedo practicar?,actividades,La UPQ contempla actividades deportivas y participación estudiantil. Consulta los grupos y eventos disponibles en el periodo actual.
+¿Hay futbol?,actividades,La UPQ contempla actividades deportivas y participación estudiantil. Consulta los grupos y eventos disponibles en el periodo actual.
+¿Hay clubes o talleres para los alumnos?,actividades,La UPQ contempla actividades artísticas y culturales. Consulta la programación vigente y los requisitos de participación.
+¿Qué actividades hay para los alumnos?,actividades,"Solicita a Servicios Estudiantiles información sobre talleres o equipos, requisitos y horarios vigentes."
+¿Dónde me entero de los eventos?,actividades,Consulta la página https://www.upq.mx/ y las comunicaciones institucionales para revisar la agenda actualizada.
+¿Hay torneos?,actividades,"La UPQ contempla participación estudiantil en actividades deportivas. Consulta los equipos, selecciones y convocatorias actuales."
+¿Hay equipos de basquetbol?,actividades,La UPQ contempla actividades deportivas y participación estudiantil. Consulta los grupos y eventos disponibles en el periodo actual.
+¿Hay becas?,becas,La UPQ cuenta con mecanismos de becas y apoyos estudiantiles. Las opciones disponibles dependen de las convocatorias y lineamientos vigentes.
+hay becas en la upq,becas,La UPQ cuenta con mecanismos de becas y apoyos estudiantiles. Las opciones disponibles dependen de las convocatorias y lineamientos vigentes.
+¿Cómo pido una beca?,becas,"Debes revisar la convocatoria correspondiente, comprobar que cumples los requisitos y presentar la solicitud y documentación durante el plazo establecido."
+¿Qué papeles piden para una beca?,becas,La documentación varía según el tipo de beca. Revisa la convocatoria vigente para conocer los comprobantes y formatos exigidos.
+¿Dónde veo cuándo abren las becas?,becas,Consulta los avisos institucionales de becas en https://www.upq.mx/ y confirma las convocatorias con Servicios Estudiantiles.
+¿Me pueden dar apoyo económico?,becas,La UPQ cuenta con mecanismos de becas y apoyos estudiantiles. Las opciones disponibles dependen de las convocatorias y lineamientos vigentes.
+¿Hay becas para buenos promedios?,becas,Los lineamientos institucionales contemplan becas relacionadas con el desempeño académico. Confirma los criterios vigentes en la convocatoria aplicable.
+¿A qué hora cierra la biblioteca?,biblioteca,Los horarios pueden variar por periodo escolar. Consulta el horario vigente directamente con la biblioteca.
+¿Hasta qué hora está abierta la biblioteca?,biblioteca,Los horarios pueden variar por periodo escolar. Consulta el horario vigente directamente con la biblioteca.
+¿Puedo llevarme libros a mi casa?,biblioteca,"Consulta con la biblioteca la disponibilidad de préstamos, los requisitos para usuarios y los plazos de devolución."
+¿Cuánto tiempo me prestan un libro?,biblioteca,"Consulta con la biblioteca la disponibilidad de préstamos, los requisitos para usuarios y los plazos de devolución."
+¿Cómo busco un libro en la biblioteca?,biblioteca,Solicita al personal de biblioteca información sobre el catálogo o los medios disponibles para buscar material bibliográfico.
+donde esta la biblioteca,biblioteca,La biblioteca se encuentra dentro de las instalaciones de la UPQ. Pregunta al personal del campus por el edificio y acceso vigentes.
+¿Cuándo inician las clases del próximo cuatrimestre?,calendario_escolar,La fecha exacta está indicada en el calendario escolar vigente; consúltalo en los avisos institucionales.
+¿Cuándo son las vacaciones de la UPQ?,calendario_escolar,Revisa el calendario escolar vigente para conocer los periodos de receso y vacaciones.
+¿Cuándo acaban las clases?,calendario_escolar,Consulta en el calendario escolar oficial la fecha de conclusión del cuatrimestre correspondiente.
+¿Qué días son festivos?,calendario_escolar,El calendario escolar y los avisos oficiales indican los días inhábiles y las suspensiones programadas.
+¿Dónde veo el calendario?,calendario_escolar,Consulta el calendario escolar publicado por la UPQ en sus canales oficiales o solicítalo en Servicios Escolares.
+¿Cuándo me reinscribo?,calendario_escolar,Los periodos de reinscripción se anuncian en el calendario y en las instrucciones emitidas por Servicios Escolares.
+¿Qué se puede estudiar en la UPQ?,carreras,"Puedes estudiar varias ingenierías (Mecatrónica, TI, Automotriz, Manufactura Avanzada, Datos e IA) y dos licenciaturas (Administración y Comercio Internacional y Aduanas)."
+¿Cuántas carreras hay?,carreras,"Carreras actuales: Ingeniería Mecatrónica, Ingeniería en Tecnologías de la Información e Innovación Digital, Ingeniería en Tecnología Automotriz, Ingeniería en Manufactura Avanzada, Ingeniería de Datos e Inteligencia Artificial, Licenciatura en Administración y Licenciatura en Comercio Internacional y Aduanas."
+¿Qué ingenierías hay?,carreras,"Puedes estudiar Ingeniería Mecatrónica, Tecnología Automotriz, Manufactura Avanzada, Tecnologías de la Información e Innovación Digital o Datos e Inteligencia Artificial."
+¿Tienen Mecatrónica?,carreras,"Sí, la UPQ ofrece Ingeniería Mecatrónica en modalidad presencial y también en modalidad mixta."
+¿Hay carrera de inteligencia artificial?,carreras,"Sí, se ofrece Ingeniería de Datos e Inteligencia Artificial."
+¿Hay carreras en modalidad mixta?,carreras,"Sí, algunas ingenierías como Mecatrónica se ofrecen también en modalidad mixta (clases sabatinas presenciales + actividades en plataforma)."
+¿Tienen carreras de negocios?,carreras,Ofrecen Licenciatura en Administración y Licenciatura en Comercio Internacional y Aduanas.
+¿Cuál es el número de la UPQ?,contacto,El teléfono principal de la UPQ es (442) 101 9000.
+telefono de la upq,contacto,El teléfono principal de la UPQ es (442) 101 9000.
+¿A qué número llamo para informes?,contacto,Puedes solicitar informes llamando al (442) 101 9000 o escribiendo a captacion@upq.edu.mx.
+¿Cómo les escribo por correo?,contacto,Para información general puedes escribir a captacion@upq.edu.mx o llamar al (442) 101 9000.
+¿Cuál es la página web de la UPQ?,contacto,El sitio web oficial de la Universidad Politécnica de Querétaro es https://www.upq.mx/
+¿Tienen redes sociales?,contacto,"Sí, la página oficial es Universidad Politécnica de Querétaro en Facebook. Busca UPQoficial."
+¿Cómo encuentro empresa para mi estadía?,estadias,"Pregunta a tu coordinación académica y al área de Vinculación por las opciones, convenios y procesos para proponer una empresa."
+¿Qué es una estadía?,estadias,Las estadías son actividades de formación vinculadas con la práctica profesional. Consulta los requisitos de tu programa educativo.
+¿Dónde hago mi estadía?,estadias,"Pregunta a tu coordinación académica y al área de Vinculación por las opciones, convenios y procesos para proponer una empresa."
+¿Cuándo empieza la estadía?,estadias,El periodo para realizar estadías depende del plan de estudios de tu carrera. Confirma la etapa correspondiente con tu coordinación.
+¿Dan clases de inglés?,idiomas,La UPQ contempla actividades de su Centro de Idiomas. Consulta la oferta y los periodos de inscripción vigentes.
+¿Cuánto cuesta el inglés?,idiomas,El costo depende del curso y del periodo. Consulta las tarifas oficiales actualizadas del Centro de Idiomas.
+¿Cómo me apunto al curso de inglés?,idiomas,"Revisa las indicaciones del Centro de Idiomas para el registro, los pagos aplicables y los grupos disponibles."
+¿Hay otros idiomas además de inglés?,idiomas,La UPQ contempla actividades de su Centro de Idiomas. Consulta la oferta y los periodos de inscripción vigentes.
+¿Hay examen para saber mi nivel de inglés?,idiomas,Pregunta al Centro de Idiomas si se aplica examen de ubicación y cómo solicitarlo.
+¿Puedo usar mi certificado TOEFL?,idiomas,Pregunta al Centro de Idiomas y a tu coordinación académica qué certificaciones o mecanismos de acreditación se aceptan.
+¿Puedo irme de intercambio?,movilidad,La UPQ contempla gestiones de vinculación con universidades del extranjero. Consulta las oportunidades disponibles y sus convocatorias.
+¿Puedo estudiar en el extranjero?,movilidad,La posibilidad depende de los acuerdos y convocatorias vigentes. Consulta los destinos autorizados con el área responsable.
+¿Cómo me voy de intercambio a otro país?,movilidad,"Solicita la convocatoria y sigue el procedimiento de postulación, revisión documental y autorización académica establecido."
+¿Cuándo abre la convocatoria de intercambio?,movilidad,Las fechas dependen de cada programa. Consulta los avisos oficiales y la oficina de Vinculación.
+¿Hay apoyo económico para estudiar fuera?,movilidad,"Pregunta por convocatorias de apoyo asociadas a movilidad; los montos, la elegibilidad y la disponibilidad varían."
+¿Qué piden para el intercambio?,movilidad,"Cada programa define requisitos académicos, documentos, idiomas y fechas. Revisa la convocatoria correspondiente."
+¿Dónde saco una constancia de estudios?,servicios_escolares,"Solicita información en Servicios Escolares sobre el procedimiento, los requisitos y el costo vigente para emitir una constancia de estudios."
+¿Cómo saco mi historial?,servicios_escolares,Servicios Escolares administra el historial académico del alumnado. Consulta el trámite de expedición con esa área.
+¿Qué hago para reinscribirme?,servicios_escolares,La reinscripción se realiza conforme al calendario y las indicaciones oficiales de la UPQ. Verifica el procedimiento vigente en Servicios Escolares.
+¿Cómo pido una credencial nueva?,servicios_escolares,Servicios Escolares gestiona documentos como las credenciales. Pregunta por el procedimiento y los requisitos de expedición o reposición.
+¿Cómo me doy de baja de una materia?,servicios_escolares,"La gestión de altas y bajas de materias corresponde a los procesos escolares. Consulta fechas, condiciones y autorización necesaria en Servicios Escolares."
+¿Cómo pido un certificado?,servicios_escolares,Servicios Escolares se encarga de la expedición de documentos académicos oficiales. Solicita ahí información sobre certificados y tiempos de entrega.
+¿Cómo me titulo?,titulacion,"Consulta con el área de Titulación los requisitos, formatos, pagos y pasos vigentes para iniciar tu trámite."
+¿Qué requisitos hay para titularme?,titulacion,Los documentos exigidos dependen del trámite y de la normativa vigente. Solicita la lista actualizada al área de Titulación.
+¿Cuánto cuesta titularme?,titulacion,Los importes pueden cambiar. Consulta el tabulador y las indicaciones de pago vigentes de la UPQ.
+¿Cuánto tarda el trámite del título?,titulacion,El plazo puede variar según el estado del expediente y los procesos administrativos. Confirma los tiempos actuales con Titulación.
+¿Cómo saco la cédula?,titulacion,Pregunta al área de Titulación cómo se realiza el registro del título y qué procedimiento corresponde para gestionar la cédula profesional ante la autoridad competente.
+¿Cómo va mi título?,titulacion,Pide al área de Titulación una actualización del estado de tu expediente y los pasos pendientes.
+¿Quién es mi tutor?,tutorias,Pregunta a tu coordinación académica cómo identificar a la persona responsable de tu tutoría.
+¿Puedo pedir asesoría de una materia?,tutorias,Consulta con tu docente o coordinación académica la disponibilidad de asesorías para la materia.
+¿Qué hago si reprobé una materia?,tutorias,"Comunícate con tu docente, tutor o coordinación para revisar apoyos académicos y alternativas de regularización."
+¿Dónde está la coordinación de mi carrera?,tutorias,Consulta el directorio institucional o pregunta en tu programa educativo por los canales de atención de la coordinación.
+¿Puedo volver a cursar una materia reprobada?,tutorias,La UPQ contempla actividades de recursamiento. Los requisitos y periodos deben confirmarse con Servicios Escolares y tu coordinación.
+¿Con quién hablo si tengo problemas en la escuela?,tutorias,"Acude a tu tutor, a la coordinación de tu programa o a Servicios Estudiantiles según la naturaleza de la situación."
