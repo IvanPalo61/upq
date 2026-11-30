@@ -381,7 +381,11 @@ def responder(
     respuesta = obtener_respuesta(
         intencion,
         consulta
+        
     )
+
+  
+    
 
     # 13. Validar que exista una respuesta adecuada
     if not respuesta or respuesta == MENSAJE_FALLBACK:

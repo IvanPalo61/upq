@@ -196,11 +196,14 @@ def obtener_respuesta(
 
         respuestas = exactas["respuesta"].unique()
 
-        # Evitar respuestas contradictorias
         if len(respuestas) == 1:
             return respuestas[0]
 
         return MENSAJE_FALLBACK
+
+
+
+
 
     # 2. Vectorizacion por palabras
     pregunta_palabras = _vec_palabras.transform(
@@ -234,6 +237,8 @@ def obtener_respuesta(
     mejor_similitud = float(
         similitud[mejor_posicion]
     )
+
+    print("MEJOR SIMILITUD:", mejor_similitud)
 
     # 6. Validar umbral de similitud
     if mejor_similitud < umbral:
