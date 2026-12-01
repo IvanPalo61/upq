@@ -1,48 +1,291 @@
-## Modelos de IA
 
-El chatbot de la UPQ recibe una pregunta y debe decidir a cuál de 15 intenciones pertenece (por ejemplo `becas`, `admision` o `ubicacion`). Para lograrlo se entrenaron dos algoritmos de aprendizaje supervisado con un dataset de preguntas etiquetadas: **SVM** y **Multinomial Naive Bayes**.
+# 🎓 Chatbot UPQ
+
+**Universidad Politécnica de Querétaro**  
+**Materia:** Fundamentos de Inteligencia Artificial  
+**Grupo:** TIID 212  
+
+## Descripción del proyecto
+
+El Chatbot UPQ es un asistente virtual desarrollado mediante 
+aprendizaje supervisado y procesamiento de lenguaje natural.
+
+Su objetivo es responder preguntas frecuentes sobre la Universidad 
+Politécnica de Querétaro, identificando la intención del usuario 
+y recuperando la respuesta correspondiente desde un dataset.
+
+El sistema funciona localmente mediante Python y librerías de 
+código abierto, sin utilizar APIs comerciales de inteligencia artificial.
+
+## Características
+
+- Clasificación de preguntas mediante SVM.
+- Comparación con Multinomial Naive Bayes.
+- Vectorización TF-IDF.
+- Optimización mediante GridSearchCV.
+- Recuperación de respuestas mediante similitud coseno.
+- Normalización de texto y variantes ortográficas.
+- Memoria de contexto conversacional.
+- Historial de conversación.
+- Fallback para preguntas no reconocidas.
+- Interfaz gráfica con Streamlit.
+- Diseño inspirado en los colores institucionales de la UPQ.
+
+## Dataset
+
+El archivo `dataset_upq.csv` contiene más de 4,500 preguntas 
+relacionadas con información universitaria.
+
+Está compuesto por tres columnas:
+
+| Columna | Descripción |
+|---|---|
+| texto | Pregunta del usuario |
+| intencion | Categoría de la pregunta |
+| respuesta | Respuesta correspondiente |
+
+Las categorías incluyen admisión, becas, carreras, ubicación, 
+contacto, costos, biblioteca, tutorías, movilidad, idiomas, 
+estadías, titulación, actividades, calendario escolar, servicios 
+escolares y TSU.
+
+## Modelos de IA
 
 ### Vectorización TF-IDF
 
-Los algoritmos solo entienden números, así que cada pregunta se convierte en un vector con TF-IDF. Este método da más peso a las palabras que distinguen una intención de otra (como "beca" o "estadía") y menos a las que aparecen en todas partes (como "la" o "de"). Se normalizaron acentos y mayúsculas, y se probaron unigramas y bigramas.
+TF-IDF transforma las preguntas en vectores numéricos, asignando 
+mayor importancia a las palabras relevantes y menor importancia 
+a las palabras frecuentes en el corpus.
 
-### Modelo 1: SVM (`modelo_svm.py`)
+Se aplican técnicas de limpieza, normalización de texto y 
+configuraciones de unigramas y bigramas.
 
-La Máquina de Vectores de Soporte representa cada pregunta como un punto en un espacio de muchas dimensiones y traza fronteras que separan las intenciones, buscando el **mayor margen posible** entre ellas. Se usó la variante lineal (`LinearSVC`), adecuada para texto. Su parámetro principal es `C`, que controla qué tan estricto es el modelo; con GridSearchCV se encontró que `C = 1` funcionaba mejor.
+### SVM (Support Vector Machine)
 
-### Modelo 2: Naive Bayes (`modelo_nb.py`)
+Se utiliza LinearSVC para clasificar las preguntas mediante 
+fronteras de decisión que separan las diferentes intenciones.
 
-Este modelo se basa en probabilidades: calcula qué tan probable es que las palabras de la pregunta pertenezcan a cada intención y elige la más probable. Se le llama "ingenuo" porque supone que las palabras son independientes entre sí, una simplificación que lo hace muy rápido, aunque menos preciso cuando varias intenciones comparten vocabulario. Su parámetro principal es `alpha`, un suavizado que evita probabilidades en cero para palabras no vistas.
+Su parámetro principal es C, el cual se optimiza mediante 
+GridSearchCV.
 
-### Comparación
+### Multinomial Naive Bayes
+
+Es un algoritmo probabilístico basado en el teorema de Bayes.
+Calcula qué intención es más probable según las características 
+textuales de la pregunta.
+
+Su parámetro principal es alpha, utilizado para el suavizado.
+
+### Comparación técnica
 
 | Aspecto | SVM | Naive Bayes |
 |---|---|---|
-| Enfoque | Geométrico: frontera de mayor margen | Probabilístico: intención más probable |
-| Supuesto principal | Las clases se separan con fronteras lineales | Las palabras son independientes |
-| Parámetro ajustado | `C` | `alpha` |
-| Velocidad | Algo más lento | Muy rápido |
-| Palabras compartidas entre intenciones | Maneja mejor la ambigüedad | Se confunde más |
+| Enfoque | Geométrico | Probabilístico |
+| Algoritmo | LinearSVC | MultinomialNB |
+| Parámetro principal | C | alpha |
+| Vectorización | TF-IDF | TF-IDF |
+| Optimización | GridSearchCV | GridSearchCV |
 
-### Resultados
+## Entrenamiento y resultados
 
-Ambos modelos usan la misma división de datos (80 % entrenamiento y 20 % prueba, `random_state = 42`) para que la comparación sea justa.
+Ambos modelos utilizan la misma metodología de evaluación:
 
-| Dataset | SVM (accuracy) | Naive Bayes (accuracy) |
-|---|---|---|
-| 300 preguntas | 0.83 | 0.65 |
-| 334 preguntas | 0.75 | 0.57 |
+- 80% de datos para entrenamiento.
+- 20% de datos para prueba.
+- Semilla aleatoria de 42.
+- Validación cruzada de 3 particiones.
+- Optimización mediante F1-score macro.
 
-El **SVM obtuvo mejores resultados** en ambos casos. La baja entre un dataset y otro se debe a que el conjunto de prueba cambió y ahora incluye más preguntas de las intenciones difíciles, no a que el modelo empeorara. Las confusiones más frecuentes ocurren entre `admision` y `costo_admision`, que comparten vocabulario.
+### Resultados de referencia
 
-### Limitaciones
+| Métrica | SVM | Naive Bayes |
+|---|---:|---:|
+| Accuracy | 97.69% | 93.73% |
+| Precision macro | 97.90% | 94.08% |
+| Recall macro | 97.92% | 94.11% |
+| F1-score macro | 97.87% | 94.06% |
+| F1 validación cruzada | 94.82% | 90.77% |
 
-- Ninguno de los dos modelos sabe decir "no sé": ante una pregunta fuera de tema, como "¿Cuál es la capital de Francia?", eligen igualmente una de las 15 intenciones.
-- El desempeño depende de la cantidad y variedad de preguntas por intención.
+Estos resultados corresponden a la evaluación registrada con 
+una versión de 4,545 preguntas. Las métricas definitivas se 
+obtienen ejecutando el Notebook con el dataset final.
 
-### Cómo ejecutarlo
+Se seleccionó SVM como modelo principal debido a su mejor 
+rendimiento en las métricas de evaluación.
 
-1. Instalar dependencias: `pip install scikit-learn pandas joblib`
-2. Entrenar el SVM: `python modelo_svm.py`
-3. Entrenar Naive Bayes y comparar: `python modelo_nb.py`
-4. Probar con preguntas propias: `python pruebas_comparadas.py`
+## Funcionamiento del chatbot
+
+El sistema realiza el siguiente proceso:
+
+1. Recibe la pregunta del usuario.
+2. Normaliza el texto.
+3. Clasifica la intención mediante SVM.
+4. Evalúa la confianza y el contexto de la conversación.
+5. Recupera la respuesta mediante similitud coseno.
+6. Devuelve la respuesta o activa el fallback.
+
+La recuperación de respuestas utiliza TF-IDF por palabras 
+y caracteres.
+
+### Memoria de contexto
+
+El chatbot almacena la última intención, la pregunta anterior 
+y un historial de hasta cinco registros, permitiendo interpretar 
+determinadas preguntas de seguimiento.
+
+Cada sesión de Streamlit cuenta con su propia memoria.
+
+### Fallback
+
+Cuando el puntaje de confianza o la similitud son insuficientes, 
+el chatbot solicita al usuario reformular su pregunta.
+
+| Parámetro | Valor |
+|---|---:|
+| Umbral de confianza | 0.25 |
+| Umbral de similitud | 0.25 |
+| Umbral de contexto | 0.10 |
+| Historial máximo | 5 registros |
+
+El puntaje de confianza de SVM no representa una probabilidad.
+
+## Estructura del proyecto
+
+    upq/
+    ├── modelos/
+    │   ├── modelo_svm.joblib
+    │   └── modelo_nb.joblib
+    ├── app.py
+    ├── motor_chatbot.py
+    ├── respuestas.py
+    ├── modelo_svm.py
+    ├── modelo_nb.py
+    ├── dataset_upq.csv
+    ├── entrenamiento.ipynb
+    ├── metadata.json
+    ├── prueba.py
+    ├── pruebas_comparadas.py
+    ├── pruebas_modelos.py
+    ├── requirements.txt
+    ├── README.md
+    └── .gitignore
+
+Los archivos .joblib contienen el clasificador entrenado y 
+su vectorizador TF-IDF mediante Pipeline, por lo que no es 
+necesario almacenar un vectorizador .pkl independiente.
+
+## Instalación
+
+### 1. Descargar el repositorio
+
+    git clone URL_DEL_REPOSITORIO
+    cd upq
+
+### 2. Crear un entorno virtual
+
+    python -m venv .venv
+
+### 3. Activar el entorno virtual
+
+Windows PowerShell:
+
+    .\.venv\Scripts\Activate.ps1
+
+Linux o macOS:
+
+    source .venv/bin/activate
+
+### 4. Instalar las dependencias
+
+    python -m pip install -r requirements.txt
+
+## Entrenar los modelos
+
+Entrenar SVM:
+
+    python modelo_svm.py
+
+Entrenar Naive Bayes y comparar los resultados:
+
+    python modelo_nb.py
+
+Los modelos entrenados se guardan en la carpeta `modelos/`.
+
+## Ejecutar Jupyter Notebook
+
+    python -m notebook
+
+Abrir el archivo `entrenamiento.ipynb`, seleccionar el kernel 
+de Python y ejecutar todas las celdas.
+
+El Notebook incluye:
+
+- Carga y limpieza del dataset.
+- Vectorización TF-IDF.
+- Entrenamiento de ambos algoritmos.
+- Métricas de evaluación.
+- Matrices de confusión.
+- Gráficas comparativas.
+- Justificación del modelo seleccionado.
+- Conclusiones.
+
+## Ejecutar el chatbot
+
+Para iniciar la interfaz gráfica:
+
+    python -m streamlit run app.py
+
+Abrir en el navegador:
+
+    http://localhost:8501
+
+Para ejecutar el chatbot desde la terminal:
+
+    python motor_chatbot.py
+
+Para realizar pruebas comparativas:
+
+    python pruebas_comparadas.py
+
+## Limitaciones
+
+- El rendimiento depende de la calidad del dataset.
+- Algunas intenciones pueden compartir vocabulario.
+- No reconoce todos los errores ortográficos.
+- La memoria de contexto es limitada.
+- La información universitaria puede cambiar.
+- Las métricas no garantizan que todas las respuestas sean correctas.
+
+## Fuentes de información
+
+- https://www.upq.mx/
+- Convocatorias y documentación institucional.
+- Información recopilada por el equipo.
+
+Los costos, fechas y requisitos deben verificarse con las 
+fuentes institucionales vigentes.
+
+## Conclusión
+
+El proyecto permitió aplicar técnicas de aprendizaje supervisado, 
+procesamiento de lenguaje natural y recuperación de información.
+
+SVM presentó mejores resultados en las evaluaciones realizadas, 
+por lo que se seleccionó como clasificador principal.
+
+La integración de memoria de contexto, similitud coseno y fallback 
+permite ofrecer una experiencia conversacional más completa.
+
+## Integrantes
+
+- Ángel Iván Palomares Morales
+- Miguel Angel Tovar Morales
+- Luis Fernando Martinez Hernandez
+- Danna Esmeralda Amador Garduño
+- Rousse Adaletze Marquez Sanchez
+
+---
+
+Universidad Politécnica de Querétaro | TIID 212
+
+Proyecto desarrollado con fines académicos.
